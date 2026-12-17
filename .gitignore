@@ -1,0 +1,18 @@
+# Службові та зібрані файли Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.lib
+*.exp
+*.tlog
+*.log
+# Файл з результатами, який створює програма
+results.txt
+*.docx
