@@ -82,7 +82,7 @@ double calculate(double x, int n)
         {
             for (int j = 1; j <= n; j++)
             {
-                y += x - (double)i * i + j;
+                y += x - (double)i + j; // змінено формулу
             }
         }
     }
